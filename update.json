@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "published_at": "2026-12-28T03:17:40Z",
+  "notes": "الإصدار الأول المستقر v1.0.0 - وضع الكشك الكامل، نظام التحديث التلقائي OTA، وحماية VMProtect Ultra",
+  "server_url": "https://github.com/darkcyberx/Nexus-Cafe-Updates/releases/download/v1.0.0/nexus-server.exe",
+  "server_exe": "https://github.com/darkcyberx/Nexus-Cafe-Updates/releases/download/v1.0.0/nexus-server.exe",
+  "server_sha256": "42d54bb4470e0936431da8157029bdaed0dcf6f8cc3439feb42856381fb44fd3",
+  "server_size": 86515534,
+  "client_url": "https://github.com/darkcyberx/Nexus-Cafe-Updates/releases/download/v1.0.0/nexus-client.exe",
+  "client_exe": "https://github.com/darkcyberx/Nexus-Cafe-Updates/releases/download/v1.0.0/nexus-client.exe",
+  "client_sha256": "7c77bb4cc23bfbe825a5cfe6be9d88b5a22cc8bed3c3dd66b128b07b73be1ec8",
+  "client_size": 7850496,
+  "launcher_url": "https://github.com/darkcyberx/Nexus-Cafe-Updates/releases/download/v1.0.0/nexus-launcher.exe",
+  "launcher_exe": "https://github.com/darkcyberx/Nexus-Cafe-Updates/releases/download/v1.0.0/nexus-launcher.exe",
+  "launcher_sha256": "ac6d87db00cd439b8483cb663243745dd2f9d1dea576c1bbcdbcc3bdd19fa74f",
+  "launcher_size": 9809920,
+  "installer_url": "https://github.com/darkcyberx/Nexus-Cafe-Updates/releases/download/v1.0.0/Nexus_Setup.exe",
+  "installer_exe": "https://github.com/darkcyberx/Nexus-Cafe-Updates/releases/download/v1.0.0/Nexus_Setup.exe",
+  "installer_sha256": "bf239ed769050abd1f0dd5093586af519f8e3a6bea720e7d663cab43666bb82d",
+  "installer_size": 40563707
+}
